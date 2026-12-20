@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="281.6 827.2 37 37">
+  <defs>
+    <path id="n" d="M285.91,834.01H290.57L292.46,838.84L294.38,834.01H298.97L294.88,845.61L299,857.04H294.31L292.46,852.41L290.67,857.04H285.91L290.1,845.61ZM308.2,834.01H314.2V848.2H316.4V852.7H314.2V857.04H309.4V852.7H300.3V848Z"/>
+    <clipPath id="c"><use href="#n"/></clipPath>
+    <linearGradient id="body" x1="0" y1="834" x2="0" y2="857" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e3b8ff"/><stop offset="1" stop-color="#a63dff"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="834" x2="0" y2="857" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ecc8ff"/></linearGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#n" y="1.5" fill="#2a0a55" stroke="#2a0a55" stroke-width="4.6"/>
+    <use href="#n" fill="#2a0a55" stroke="#2a0a55" stroke-width="4.6"/>
+    <use href="#n" fill="url(#rim)" stroke="url(#rim)" stroke-width="1.9"/>
+    <use href="#n" fill="url(#body)"/>
+    <path clip-path="url(#c)" d="M284,832H317V843.5C306,846.6 295,846.6 284,843.5Z" fill="#fff" opacity=".42"/>
+    <!-- El hueco del 4 va aparte, con un borde más fino que el exterior para que no se cierre. -->
+    <path d="M309.4,840.2V848H304.2Z" fill="#2a0a55" stroke="url(#rim)" stroke-width="1"/>
+  </g>
+</svg>

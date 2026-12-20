@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="281.6 827.2 37 37">
+  <defs>
+    <path id="n" fill-rule="evenodd" d="M285.91,834.01H290.57L292.46,838.84L294.38,834.01H298.97L294.88,845.61L299,857.04H294.31L292.46,852.41L290.67,857.04H285.91L290.1,845.61ZM303.75,834.01L301.06,836.79V841.49H305.51V838.54H309.93V841.05L301.06,847.72V857.04H314.38V849.63H309.93V852.58H305.51V849.9L314.38,843.26V836.79L311.68,834.01Z"/>
+    <clipPath id="c"><path clip-rule="evenodd" d="M285.91,834.01H290.57L292.46,838.84L294.38,834.01H298.97L294.88,845.61L299,857.04H294.31L292.46,852.41L290.67,857.04H285.91L290.1,845.61ZM303.75,834.01L301.06,836.79V841.49H305.51V838.54H309.93V841.05L301.06,847.72V857.04H314.38V849.63H309.93V852.58H305.51V849.9L314.38,843.26V836.79L311.68,834.01Z"/></clipPath>
+    <linearGradient id="body" x1="0" y1="834" x2="0" y2="857" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9fd4ff"/><stop offset="1" stop-color="#0098f5"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="834" x2="0" y2="857" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#a5e4ff"/></linearGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#n" y="1.5" fill="#04204a" stroke="#04204a" stroke-width="4.6"/>
+    <use href="#n" fill="#04204a" stroke="#04204a" stroke-width="4.6"/>
+    <use href="#n" fill="url(#rim)" stroke="url(#rim)" stroke-width="1.9"/>
+    <use href="#n" fill="url(#body)"/>
+  </g>
+  <path clip-path="url(#c)" d="M284,832H317V843.5C306,846.6 295,846.6 284,843.5Z" fill="#fff" opacity=".42"/>
+</svg>

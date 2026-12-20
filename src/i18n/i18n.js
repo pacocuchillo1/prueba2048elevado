@@ -1,0 +1,241 @@
+import { storage } from '../platform/storage.js';
+
+const STRINGS = {
+  es: {
+    score: 'PUNTOS',
+    best: 'RÉCORD',
+    settings: 'Ajustes',
+    shop: 'Tienda',
+    close: 'Cerrar',
+    sound: 'Efectos',
+    volume: 'Volumen',
+    language: 'Idioma',
+    restart: 'Reiniciar partida',
+    rewindTitle: '¿Otra oportunidad?',
+    rewindText: 'Vuelve {moves} movimientos atrás y sálvate. Solo una vez por partida.',
+    rewindAd: 'Ver anuncio y volver',
+    restartConfirm: '¿Seguro? Pulsa otra vez',
+    music: 'Música',
+    themes: 'Temas',
+    upgrades: 'Mejoras',
+    upgradesHint: 'Son para siempre y valen en todas tus partidas.',
+    upgrade_energy: 'Barra rápida',
+    upgrade_energy_text: 'La barra se llena con menos puntos.',
+    upgrade_energy_value: '−{value} %',
+    upgrade_boost: 'Más tiempo ×2 y ×4',
+    upgrade_boost_text: 'Los multiplicadores de la ruleta duran más.',
+    upgrade_boost_value: '{value} mov.',
+    upgrade_fuse: 'Gran fusión',
+    upgrade_fuse_text: 'El premio de fusión junta más parejas.',
+    upgrade_fuse_value: '{value} parejas',
+    upgrade_start: 'Tirada de salida',
+    upgrade_start_text: 'Empiezas con una tirada. Desde la próxima partida.',
+    upgrade_start_value: '{value} tirada',
+    upgradeBuy: 'Mejorar',
+    upgradeMax: 'Al máximo',
+    upgradeDone: '¡Mejora conseguida!',
+    gameOver: 'Fin de la partida',
+    newRecord: '¡Nuevo récord!',
+    playAgain: 'Jugar otra vez',
+    paused: 'En pausa',
+    resume: 'Toca para continuar',
+    heartTitle: 'Segundo corazón',
+    heartText: 'Mira un anuncio y tendrás un corazón más en esta partida. También puede tocarte en la ruleta.',
+    watchAd: 'Ver anuncio',
+    noThanks: 'No, gracias',
+    spin: 'GIRAR',
+    spinning: 'Girando…',
+    fillBar: 'Llena la barra',
+    spinReady: '¡Barra llena! Tienes una tirada',
+    prize_heart: '¡Un corazón más!',
+    prize_double: '¡Puntos ×2 durante {moves} movimientos!',
+    prize_quad: '¡Puntos ×4 durante {moves} movimientos!',
+    prize_fuse: '¡Fusión! Menos fichas estorbando',
+    prize_ticket: '¡Un ticket para la tienda!',
+    ticketsHint: 'Consigue tickets en la ruleta y cámbialos por temas o mejoras.',
+    ticketOne: 'ticket',
+    ticketMany: 'tickets',
+    useTheme: 'Usar',
+    inUse: 'En uso',
+    freeTicket: 'Consigue 1 ticket',
+    freeTicketText: 'Mira un anuncio y gástalo en lo que quieras.',
+    adsOff: 'Los anuncios no están disponibles ahora mismo.',
+    ticketEarned: '¡+1 ticket!',
+    theme_aurora: 'Aurora',
+    theme_classic: 'Clásico',
+    theme_neon: 'Neón',
+    theme_ocean: 'Océano',
+    theme_candy: 'Caramelo',
+    theme_christmas: 'Navidad',
+    mission: 'Misión del cristal',
+    missionOffer: '¿Me ayudas con una cosa?',
+    missionActive: '¡Vas muy bien!',
+    missionAccept: 'Aceptar',
+    missionContinue: 'Seguir jugando',
+    missionOther: 'Dame otra',
+    missionReward: 'Premio:',
+    mission_text_merge: 'Fusiona {goal} parejas',
+    mission_text_make: 'Crea {goal} fichas de {value}',
+    mission_text_board: 'Haz un {value} en el tablero de {board}',
+    mission_text_combo: 'Fusiona {goal} parejas en un solo movimiento',
+    mission_text_score: 'Consigue {goal} puntos',
+    board_0: 'arriba a la izquierda',
+    board_1: 'arriba a la derecha',
+    board_2: 'abajo a la izquierda',
+    board_3: 'abajo a la derecha',
+    reward_energy: 'media barra',
+    reward_spin: '1 tirada',
+    reward_ticket: '1 ticket',
+    mission_offer: '¡Misión nueva! Toca el cristal',
+    mission_done: '¡Misión cumplida! Toca el cristal',
+    mission_energy: '¡Media barra de regalo!',
+    mission_spin: '¡Una tirada de regalo!',
+    mission_ticket: '¡Un ticket de regalo!',
+    giftTitle: 'Un regalo para ti',
+    giftOpen: 'Toca para abrirlo',
+    giftTheme: '¡Tema Navidad, gratis!',
+    giftText: 'Fichas de regalo, nieve y villancicos. Tuyo para siempre.',
+    giftUse: 'Usar ahora',
+    giftLater: 'Más tarde',
+    adUnavailable: 'No hay anuncios disponibles ahora mismo',
+  },
+  en: {
+    score: 'SCORE',
+    best: 'BEST',
+    settings: 'Settings',
+    shop: 'Shop',
+    close: 'Close',
+    sound: 'Effects',
+    volume: 'Volume',
+    language: 'Language',
+    restart: 'Restart game',
+    rewindTitle: 'One more chance?',
+    rewindText: 'Go back {moves} moves and save yourself. Only once per game.',
+    rewindAd: 'Watch ad and go back',
+    restartConfirm: 'Sure? Press again',
+    music: 'Music',
+    themes: 'Themes',
+    upgrades: 'Upgrades',
+    upgradesHint: 'They last forever and work in every game.',
+    upgrade_energy: 'Fast bar',
+    upgrade_energy_text: 'You need fewer points to fill the bar.',
+    upgrade_energy_value: '−{value}%',
+    upgrade_boost: 'Longer ×2 and ×4',
+    upgrade_boost_text: 'Wheel multipliers last longer.',
+    upgrade_boost_value: '{value} moves',
+    upgrade_fuse: 'Big fusion',
+    upgrade_fuse_text: 'The fusion prize joins more pairs.',
+    upgrade_fuse_value: '{value} pairs',
+    upgrade_start: 'Head start',
+    upgrade_start_text: 'Start with one spin. From your next game.',
+    upgrade_start_value: '{value} spin',
+    upgradeBuy: 'Upgrade',
+    upgradeMax: 'Maxed out',
+    upgradeDone: 'Upgrade unlocked!',
+    gameOver: 'Game over',
+    newRecord: 'New best score!',
+    playAgain: 'Play again',
+    paused: 'Paused',
+    resume: 'Tap to continue',
+    heartTitle: 'Second heart',
+    heartText: 'Watch an ad to get one more heart for this game. You can also win it on the wheel.',
+    watchAd: 'Watch ad',
+    noThanks: 'No, thanks',
+    spin: 'SPIN',
+    spinning: 'Spinning…',
+    fillBar: 'Fill the bar',
+    spinReady: 'Bar full! You have a spin',
+    prize_heart: 'One more heart!',
+    prize_double: '×2 points for {moves} moves!',
+    prize_quad: '×4 points for {moves} moves!',
+    prize_fuse: 'Fusion! Less clutter on the board',
+    prize_ticket: 'A ticket for the shop!',
+    ticketsHint: 'Win tickets on the wheel and trade them for themes or upgrades.',
+    ticketOne: 'ticket',
+    ticketMany: 'tickets',
+    useTheme: 'Use',
+    inUse: 'In use',
+    freeTicket: 'Get 1 ticket',
+    freeTicketText: 'Watch an ad and spend it on anything.',
+    adsOff: 'Ads are not available right now.',
+    ticketEarned: '+1 ticket!',
+    theme_aurora: 'Aurora',
+    theme_classic: 'Classic',
+    theme_neon: 'Neon',
+    theme_ocean: 'Ocean',
+    theme_candy: 'Candy',
+    theme_christmas: 'Christmas',
+    mission: 'Crystal mission',
+    missionOffer: 'Can you help me?',
+    missionActive: "You're doing great!",
+    missionAccept: 'Accept',
+    missionContinue: 'Keep playing',
+    missionOther: 'Another one',
+    missionReward: 'Reward:',
+    mission_text_merge: 'Merge {goal} pairs',
+    mission_text_make: 'Make {goal} tiles of {value}',
+    mission_text_board: 'Make a {value} on the {board} board',
+    mission_text_combo: 'Merge {goal} pairs in a single move',
+    mission_text_score: 'Score {goal} points',
+    board_0: 'top-left',
+    board_1: 'top-right',
+    board_2: 'bottom-left',
+    board_3: 'bottom-right',
+    reward_energy: 'half a bar',
+    reward_spin: '1 spin',
+    reward_ticket: '1 ticket',
+    mission_offer: 'New mission! Tap the crystal',
+    mission_done: 'Mission complete! Tap the crystal',
+    mission_energy: 'Half a bar for you!',
+    mission_spin: 'A free spin for you!',
+    mission_ticket: 'A ticket for you!',
+    giftTitle: 'A gift for you',
+    giftOpen: 'Tap to open it',
+    giftTheme: 'Christmas theme, free!',
+    giftText: 'Gift tiles, snow and carols. Yours forever.',
+    giftUse: 'Use it now',
+    giftLater: 'Later',
+    adUnavailable: 'No ads available right now',
+  },
+};
+
+/** Inglés salvo que el jugador elija otro idioma en Ajustes. */
+const DEFAULT_LANGUAGE = 'en';
+/** null hasta que se pide por primera vez: el guardado aún no está listo al cargar el módulo. */
+let current = null;
+const formatters = {};
+
+export function getLanguage() {
+  if (!current) {
+    const saved = storage.get('language', DEFAULT_LANGUAGE);
+    current = Object.hasOwn(STRINGS, saved) ? saved : DEFAULT_LANGUAGE;
+  }
+  return current;
+}
+/** Texto traducido; `values` rellena los huecos {así}. */
+export const t = (key, values = {}) =>
+  STRINGS[getLanguage()][key].replace(/\{(\w+)\}/g, (_, name) => values[name]);
+/** Se llama en cada fotograma: crear el formateador cada vez saldría caro. */
+export function formatNumber(value) {
+  const language = getLanguage();
+  formatters[language] ??= new Intl.NumberFormat(language, { useGrouping: 'always' });
+  return formatters[language].format(value);
+}
+
+export function setLanguage(language) {
+  current = language;
+  storage.set('language', language);
+  translateDom();
+}
+
+/** Traduce los elementos con data-i18n (texto) y data-i18n-label (aria-label y title). */
+export function translateDom() {
+  document.documentElement.lang = getLanguage();
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    el.textContent = t(el.dataset.i18n);
+  });
+  document.querySelectorAll('[data-i18n-label]').forEach((el) => {
+    el.setAttribute('aria-label', t(el.dataset.i18nLabel));
+    el.title = t(el.dataset.i18nLabel);
+  });
+}

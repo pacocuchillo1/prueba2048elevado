@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-64 -64 128 128">
+  <defs>
+    <path id="h" d="M0,-27.7C9.86,-45.27 29.57,-45.27 39.42,-36.49C49.28,-27.7 49.28,-10.16 39.42,7.4C32.52,20.57 14.78,33.73 0,42.51C-14.78,33.73 -32.52,20.57 -39.42,7.4C-49.28,-10.16 -49.28,-27.7 -39.42,-36.49C-29.57,-45.27 -9.86,-45.27 0,-27.7Z"/>
+    <clipPath id="c"><use href="#h"/></clipPath>
+    <linearGradient id="rim" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#fff1f3"/><stop offset=".45" stop-color="#ffb3be"/><stop offset="1" stop-color="#d9566e"/></linearGradient>
+    <linearGradient id="body" x1=".3" y1="0" x2=".55" y2="1"><stop offset="0" stop-color="#ff4a68"/><stop offset=".45" stop-color="#f3063d"/><stop offset="1" stop-color="#98001f"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+    <radialGradient id="bounce" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff7b93" stop-opacity=".75"/><stop offset="1" stop-color="#ff7b93" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g transform="translate(0 1)">
+    <use href="#h" y="2.5" fill="#4d0214" stroke="#4d0214" stroke-width="19" stroke-linejoin="round"/>
+    <use href="#h" fill="url(#rim)" stroke="url(#rim)" stroke-width="14" stroke-linejoin="round"/>
+    <use href="#h" fill="url(#body)"/>
+    <g clip-path="url(#c)">
+      <ellipse cx="16" cy="20" rx="27" ry="20" fill="url(#bounce)"/>
+      <path d="M-46,-12C-44,-38 -22,-46 -8,-32C-3,-27 3,-27 8,-32C22,-46 44,-38 46,-12C30,-20 14,-13 0,-11C-16,-9 -32,-8 -46,-12Z" fill="url(#shine)" opacity=".55"/>
+      <use href="#h" fill="none" stroke="#6b0018" stroke-opacity=".55" stroke-width="5"/>
+    </g>
+    <path d="M-36,-20C-35,-28 -29,-33 -22,-33" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  </g>
+</svg>

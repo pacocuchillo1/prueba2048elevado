@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-64 -64 128 128">
+  <defs>
+    <path id="t" d="M-44,-28H44A6,6 0 0 1 50,-22V-10A10,10 0 0 0 50,10V22A6,6 0 0 1 44,28H-44A6,6 0 0 1 -50,22V10A10,10 0 0 0 -50,-10V-22A6,6 0 0 1 -44,-28Z"/>
+    <clipPath id="c"><use href="#t"/></clipPath>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdc6b"/><stop offset="1" stop-color="#f09a12"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+  </defs>
+  <g transform="rotate(-14)" stroke-linejoin="round">
+    <use href="#t" y="3" fill="#4d2600" stroke="#4d2600" stroke-width="13"/>
+    <use href="#t" fill="url(#rim)" stroke="url(#rim)" stroke-width="7"/>
+    <use href="#t" fill="url(#body)"/>
+    <g clip-path="url(#c)">
+      <path d="M-52,-30H52V-5C18,3 -18,3 -52,-5Z" fill="#fff" opacity=".32"/>
+      <path d="M-31,-24V26M31,-24V26" stroke="#a85f00" stroke-width="3.6" stroke-dasharray="5 5.5" stroke-linecap="round"/>
+    </g>
+    <path d="M0,-19L5.6,-6.7L19,-5.2L9,3.9L11.8,17.1L0,10.4L-11.8,17.1L-9,3.9L-19,-5.2L-5.6,-6.7Z" transform="translate(0 2)" fill="#8f4a00" stroke="#8f4a00" stroke-width="4"/>
+    <path d="M0,-19L5.6,-6.7L19,-5.2L9,3.9L11.8,17.1L0,10.4L-11.8,17.1L-9,3.9L-19,-5.2L-5.6,-6.7Z" fill="#fff"/>
+  </g>
+</svg>

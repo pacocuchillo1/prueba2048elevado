@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-64 -64 128 128">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#e8961a"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b4bbd6"/></linearGradient>
+  </defs>
+  <g transform="translate(0 4)" stroke-linejoin="round">
+    <path d="M-12,-56H12L0,-34Z" fill="#3b1d00" stroke="#3b1d00" stroke-width="9"/>
+    <circle cy="2.5" r="52" fill="#3b1d00"/><circle r="51" fill="#3b1d00"/><circle r="47" fill="url(#gold)"/>
+    <path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(0)" fill="#f3335f"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(45)" fill="#1f93f0"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(90)" fill="#9a45f0"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(135)" fill="#27b368"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(180)" fill="#f3335f"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(225)" fill="#1f93f0"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(270)" fill="#9a45f0"/><path d="M0,0L-15.31,-36.96A40,40 0 0 1 15.31,-36.96Z" transform="rotate(315)" fill="#27b368"/>
+    <path d="M-40,0A40,40 0 0 1 40,0C20,9 -20,9 -40,0Z" fill="#fff" opacity=".26"/>
+    <circle r="13" fill="#3b1d00"/><circle r="10" fill="url(#gold)"/>
+    <path d="M-12,-56H12L0,-34Z" fill="url(#metal)" stroke="#fff" stroke-width="2.5"/>
+  </g>
+</svg>
